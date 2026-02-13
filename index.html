@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lourdes Rotela, Estudiante de Diseño Gráfico">
+    <title>Café Gimenez</title>
+    <link rel="icon" type="imegen/png" href="img/LOGO/icon-logo.png">
+
+
+    <!-- Bootstrap links css -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+
+    <!-- Fancybox AOS -->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@4.0/dist/fancybox.css">
+        <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css">
+
+
+    <!-- Font/Swiper-bundle links -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+
+    <!-- Style links css -->
+        <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body>
+    <!-- Encabezado -->
+    <nav class="navbar py-3 navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="#"><img src="img/LOGO/logocafe.png" alt="logocafe"></a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarColor02" aria-controls="navbarColor02" aria-expanded="false" aria-label="Navegación de palanca">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarColor02">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Inicio</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="nosotros.html">Nosotros</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="servicios.html">Servicios</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="menu.html">Menú</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="galeria.html">Galería</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="productos.html">Productos</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contactanos.html">Contactanos</a>
+                    </li>
+                </ul>
+
+    <!-- Nav Iconos -->
+                <div class="nav-btn d-flex ms-lg-3">
+                    <a href="#"><i class="fas fa-user"></i></a>
+                    <a href="#"><i class="fas fa-bag-shopping"></i></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+
+
+    <!-- Sección Encabezado Banner -->
+    <header class="banner d-flex align-items-center justify-content-center text-center">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 py-2 mx-auto">
+                    <h1 class="display-2 fw-semibold align-items-center" data-aos="zoom-in">DISFRUTA UN CAFÉ <br> recién hecho</h1>
+                    <p class="mt-4 mb-2 py-2 p-5" data-aos="zoom-in">Bienvenido a un sabor incleíble en <br> cada momento y lugar</p>
+                </div>
+            </div>
+
+            <div class="inicio-scroll mx-2 mx-auto mt-6 py-4" data-aos="fade-down">
+                <a href="#nosotros"><img src="img/SCROLL/scrolldesplazado.png" alt="scrolldesplazado"></a>
+            </div>
+        </div>
+    </header>
+
+
+
+
+    <main>
+    <!-- Sección De Servicios iconos -->
+    <section class="sección-iconos p-3">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 py-md-0 mt-2 box-iconos">
+                    <div class="text-center mt-2">
+                        <a href="#contactanos"><img src="img/SERVICIOSICONOS/Cafedecalidad.png" alt="cafedecalidad"></a>
+                        <div class="p-1">
+                            <h2>Café de Calidad</h2>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 py-md-0 mt-2 box-iconos">
+                    <div class="text-center mt-2">
+                        <a href="#contactanos"><img src="img/SERVICIOSICONOS/TiendasdeCafe.png" alt="tiendasdeCafe"></a>
+                        <div class="p-1">
+                            <h2>Tiendas</h2>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 py-md-0 mt-2 box-iconos">
+                    <div class="text-center mt-2">
+                        <a href="#contactanos"><img src="img/SERVICIOSICONOS/GratisEnvios.png" alt="gratisEnvios"></a>
+                        <div class="p-1">
+                            <h2>Envíos Gratis</h2>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <!-- Sección De Nosotros -->
+    <section class="nosotros py-5" id="nosotros">
+        <div class="container">
+            <div class="row py-5">
+                <div class="position-relative d-flex align-items-center justify-content-center text-align-center mb-3">
+                    <h2 class="titulo-h2 display-1 position-absolute text-uppercase">POR QUÉ</h2>
+                    <h3 class="titulos-h3 position-absolute">Nosotros</h3>
+                </div>
+            </div>
+
+
+            <div class="nosotros-box position-relative">
+                <div class="row mx-6">
+                    <div class="col-md-6 col-lg-5 my-2 py-4">
+                        <div class="derecha-img" data-aos="fade-down">
+                            <img src="img/NOSOTROS/cartel_chico.jpg" alt="cartel_chico">
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-7 py-4">
+                        <div class="derecha-texto px-3 my-4 py-1" data-aos="fade-down">
+                            <h4 class="py-2 fs-4">Hola familia GIMENEZ!!</h4>
+                            <p class="mb-4 m-auto me-lg-2">Antes que nada, les presentamos nuestra historia de como nació este proyecto. En el año 2020 abrimos las puertas de
+                            una cafetería llamado <strong>Café Gimenez,</strong> con la misión de poder compartir nuestros cafés orgánicos, recién tostados. <br> Pensada para los
+                            amantes del cafés, esta cafetería está dedicada a ofrecer las mejores variedades de granos seleccionado, molido en el momento y preparado con dedicación
+                            y brindar una experiencia auténtica. <br> Nuestros local están pensados para ofrecerles un espacio cálido, moderno, y relajante donde cada detalles
+                            invita a disfrutar del café con todos los sentidos.</p>
+                        </div>
+
+                        <div class="mt-2" data-aos="fade-down">
+                            <a href="nosotros.html" class="btn">Leer Más</a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="divider mt-4 pt-2"></div>
+                <div class="row flex-row-reverse">
+                    <div class="col-md-6 col-lg-5 my-2 py-2">
+                        <div class="izquierda-img py-2" data-aos="fade-down">
+                            <img src="img/NOSOTROS/haciendo_cafe.jpg" alt="haciendo_cafe">
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-7">
+                        <div class="izquierda-texto px-3 my-4 py-4" data-aos="fade-down">
+                            <p class="mb-6 m-auto me-lg-2"> En <strong>Café Gimenez</strong> contamos con un equipo apasionado por los cafés orgánicos. <br> Cada miembro de nuestras
+                            cafeterías comparten las mismas misión, y como conservar la máxima calidad, en las materias primas como en la cuidadosa selección de los granos verdes
+                            con los que trabajamos. Prestamos especial atención al proceso en el tueste, desarrollo y en el almacenados, asegurando un empaque óptimo de los granos
+                            ya tostados. <br> La experiencia y dedicación de nuestro equipo nos ha permitio a la cafetería <em>Café Gimenez</em> a posicionarnos como un referente
+                            dentro de la industria del café.</p>
+                            <span>"La vida comienza después del café"</span>
+                        </div>
+
+                        <div class="mt-2" data-aos="fade-down">
+                            <a href="nosotros.html" class="btn">Leer Más</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <!-- Sección De Servicios -->
+    <section class="servicios py-5" id="servicios">
+        <div class="container">
+            <div class="row py-4">
+                <div class="position-relative d-flex align-items-center justify-content-center text-align-center my-4 py-5 mb-3">
+                    <h2 class="titulo-h2 display-1 position-absolute text-uppercase">CAFÉ Y</h2>
+                    <h3 class="titulos-h3 position-absolute">Servicios</h3>
+                </div>
+            </div>
+
+            <div class="row g-4 py-5 align-items-center text-center">
+                <div class="col-lg-3 col-sm-6 gy-2 my-5 py-2" data-aos="fade-down" data-aos-delay="160">
+                    <div class="ser-box">
+                        <a class="display-4" href="menu.html"><img class="align-items-center my-5 py-5" src="img/SERVICIOS/tiposdecafe.png" alt="tiposdecafe"></a>
+                        <h4 class="mb-3 mt-4">Tipos de cafe</h4>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-sm-6 gy-2 my-5 py-2" data-aos="fade-down" data-aos-delay="260">
+                    <div class="ser-box">
+                        <a class="display-4" href="productos.html"><img class="align-items-center my-5 py-5" src="img/SERVICIOS/maquinas.png" alt="maquinas"></a>
+                        <h4 class="mb-3 mt-4">Maquinas</h4>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-sm-6 gy-2 my-5 py-2" data-aos="fade-down" data-aos-delay="360">
+                    <div class="ser-box">
+                        <a class="display-4" href="menu.html"><img class="align-items-center my-5 py-5" src="img/SERVICIOS/pasteleria.png" alt="pasteleria"></a>
+                        <h4 class="mb-3 mt-4">Pastelería</h4>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-sm-6 gy-2 my-5 py-2" data-aos="fade-down" data-aos-delay="460">
+                    <div class="ser-box">
+                        <a class="display-4" href="menu.html"><img class="align-items-center my-5 py-5" src="img/SERVICIOS/takeaway.png" alt="takeaway"></a>
+                        <h4 class="mb-3 mt-4">Take a Way</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <!-- Sección De Menú -->
+    <section class="menú py-5" id="menú">
+        <div class="container">
+            <div class="row py-5">
+                <div class="position-relative d-flex align-items-center justify-content-center text-align-center mb-3">
+                    <h2 class="titulo-h2 display-1 text-uppercase py-4">CLASICOS</h2>
+                    <h3 class="titulos-h3 position-absolute py-4">Menú</h3>
+                </div>
+            </div>
+
+            <div class="row d-flex flx-wrap">
+                <ul class="nav justify-content-around" id="myTab" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="dulces-tab" data-bs-toggle="tab" data-bs-target="#dulces-tab-pane" type="button" role="tab" aria-controls="dulces-tab-pane" aria-selected="true">DULCES</button>
+                        <span class="stock ms-3">4 Productos</span>
+                    </li>
+
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="café-tab" data-bs-toggle="tab" data-bs-target="#café-tab-pane" type="button" role="tab" aria-controls="café-tab-pane" aria-selected="false">CAFÉ</button>
+                        <span class="stock ms-3">4 Productos</span>
+                    </li>
+
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tortas-tab" data-bs-toggle="tab" data-bs-target="#tortas-tab-pane" type="button" role="tab" aria-controls="tortas-tab-pane" aria-selected="false">TORTAS</button>
+                        <span class="stock ms-3">4 Productos</span>
+                    </li>
+                </ul>
+
+
+                <div class="tab-content" id="myTabContent">
+                    <!-- DULCES -->
+                    <div class="tab-pane fade show active" id="dulces-tab-pane" role="tabpanel" aria-labelledby="dulces-tab" tabindex="0">
+                        <div class="row g-4 g-xxl-4">
+                            <div class="col-mb-3 col-sm-6 py-3" data-aos="fade-down">
+                                <div class="menú-item">
+                                    <div class="menú-shape py-1 text-center">
+                                        <img src="img/MENU/croissant.png" alt="croissant">
+                                    </div>
+                                    <div class="menú-datos py-1">
+                                        <h4>Croissant</h4>
+                                        <p>$ 3.800 <i class="fa-solid fa-credit-card"></i></p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-mb-3 col-sm-6 py-3" data-aos="fade-down">
+                                <div class="menú-item">
+                                    <div class="menú-shape py-1 text-center">
+                                        <img src="img/MENU/cookieschips.png" alt="cookieschips">
+                                    </div>
+                                    <div class="menú-datos py-1">
+                                        <h4>Cookies</h4>
+                                        <p>$ 1.200 <i class="fa-solid fa-credit-card"></i></p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-mb-3 col-sm-6 py-3" data-aos="fade-down">
+                                <div class="menú-item">
+                                    <div class="menú-shape py-1 text-center">
+                                        <img src="img/MENU/panecillosconpasas.png" alt="panecillosconpasas">
+                                    </div>
+                                    <div class="menú-datos py-1">
+                                        <h4>Panecillos</h4>
+                                        <p>$ 1.600 <i class="fa-solid fa-credit-card"></i></p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-mb-3 col-sm-6 py-3" data-aos="fade-down">
+                                <div class="menú-item">
+                                    <div class="menú-shape py-1 text-center">
+                                        <img src="img/MENU/medialuna.png" alt="medialuna">
+                                    </div>
+                                    <div class="menú-datos py-1">
+                                        <h4>Medialuna</h4>
+                                        <p>$ 1.400 <i class="fa-solid fa-credit-card"></i></p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!-- CAFÉ -->
+                    <div class="tab-pane fade show" id="café-tab-pane" role="tabpanel" aria-labelledby="café-tab" tabindex="0">
+                        <div class="row g-4 g-xxl-4">
+                            <div class="col-mb-3 col-sm-6 py-3" data-aos="fade-down">
+                                <div class="menú-item">
+                                    <div class="menú-shape py-1 text-center">
+                                        <img src="img/MENU/m1mocchiato.png" alt="m1mocchiato">
+                                    </div>
+                                    <div class="menú-datos py-1">
+                                        <h4>MOCCHIATO</h4>
+                                        <p>$ 2.300 <i class="fa-solid fa-credit-card"></i></p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-mb-3 col-sm-6 py-3" data-aos="fade-down">
+                                <div class="menú-item">
+                                    <div class="menú-shape py-1 text-center">
+                                        <img src="img/MENU/m2latte.png" alt="m2latte">
+                                    </div>
+                                    <div class="menú-datos py-1">
+                                        <h4>LATTE</h4>
+                                        <p>$ 3.400 <i class="fa-solid fa-credit-card"></i></p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-mb-3 col-sm-6 py-3" data-aos="fade-down">
+                                <div class="menú-item">
+                                    <div class="menú-shape py-1 text-center">
+                                        <img src="img/MENU/m3flatwhite.png" alt="m3flatwhite">
+                                    </div>
+                                    <div class="menú-datos py-1">
+                                        <h4>FLAT WHITE</h4>
+                                        <p>$ 3.000 <i class="fa-solid fa-credit-card"></i></p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-mb-3 col-sm-6 py-3" data-aos="fade-down">
+                                <div class="menú-item">
+                                    <div class="menú-shape py-1 text-center">
+                                        <img src="img/MENU/m4americano.png" alt="m4americano">
+                                    </div>
+                                    <div class="menú-datos py-1">
+                                        <h4>AMERICANO</h4>
+                                        <p>$ 2.200 <i class="fa-solid fa-credit-card"></i></p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!-- TORTAS -->
+                    <div class="tab-pane fade show" id="tortas-tab-pane" role="tabpanel" aria-labelledby="tortas-tab" tabindex="0">
+                        <div class="row g-4 g-xxl-4">
+                            <div class="col-mb-3 col-sm-6 py-3" data-aos="fade-down">
+                                <div class="menú-item">
+                                    <div class="menú-shape py-1 text-center">
+                                        <img src="img/MENU/cakealmendra.png" alt="cakealmendra">
+                                    </div>
+                                    <div class="menú-datos py-1">
+                                        <h4>Cake almendra</h4>
+                                        <p>$ 2.000 <i class="fa-solid fa-credit-card"></i></p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-mb-3 col-sm-6 py-3" data-aos="fade-down">
+                                <div class="menú-item">
+                                    <div class="menú-shape py-1 text-center">
+                                        <img src="img/MENU/cupcake.png" alt="cupcake">
+                                    </div>
+                                    <div class="menú-datos py-1">
+                                        <h4>Cupcake</h4>
+                                        <p>$ 1.600 <i class="fa-solid fa-credit-card"></i></p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-mb-3 col-sm-6 py-3" data-aos="fade-down">
+                                <div class="menú-item">
+                                    <div class="menú-shape py-1 text-center">
+                                        <img src="img/MENU/donuts.png" alt="donuts">
+                                    </div>
+                                    <div class="menú-datos py-1">
+                                        <h4> Donuts</h4>
+                                        <p>$ 2.800 <i class="fa-solid fa-credit-card"></i></p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-mb-3 col-sm-6 py-3" data-aos="fade-down">
+                                <div class="menú-item">
+                                    <div class="menú-shape py-1 text-center">
+                                        <img src="img/MENU/redpie.png" alt="redpie">
+                                    </div>
+                                    <div class="menú-datos py-1">
+                                        <h4> Red Velvet</h4>
+                                        <p>$ 3.600 <i class="fa-solid fa-credit-card"></i></p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="row">
+                <div class="col-lg-4 m-auto text-center">
+                    <div class="info-menú-box-text" data-aos="fade-down">
+                        <a href="menu.html" class="btn">Ver Más</a>                            
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <!-- Sección De Galería -->
+    <section  class="galería" id="galería">
+        <div class="container py-5">
+            <div class="row py-5">
+                <div class="position-relative d-flex align-items-center justify-content-center text-align-center py-3 mb-3">
+                    <h2 class="titulo-h2 display-1 position-absolute text-uppercase">NUESTRA</h2>
+                    <h3 class="titulos-h3 position-absolute">Galería</h3>
+                </div>
+            </div>
+
+
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <div class="galeria-box mt-3" data-aos="fade-down">
+                        <div class="galeria-img">
+                            <img src="img/GALERIA/granosarbol.jpg" alt="granosarbol">
+                        </div>
+                        <a href="img/GALERIA/granosarbol.jpg" data-fancybox="galeria" class="btn-brand">VER</a>
+                    </div>
+
+                    <div class="galeria-box mt-3" data-aos="fade-down">
+                        <div class="galeria-img">
+                            <img src="img/GALERIA/granotostadoconmolino.jpg" alt="granotostadoconmolino">
+                        </div>
+                        <a href="img/GALERIA/granotostadoconmolino.jpg" data-fancybox="galeria" class="btn-brand">VER</a>
+                    </div>
+                </div>
+
+
+                <div class="col-md-6">
+                    <div class="row blog-series">
+                        <div class="col-md-6 mt-3" data-aos="fade-down">
+                            <div class="galeria-box">
+                                <div class="galeria-img">
+                                    <img src="img/GALERIA/cannoliconcafe.jpg" alt="cannoliconcafe">
+                                </div>
+                                <a href="img/GALERIA/cannoliconcafe.jpg" data-fancybox="galeria" class="btn-brand">VER</a>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 mt-3" data-aos="fade-down">
+                            <div class="galeria-box">
+                                <div class="galeria-img">
+                                    <img src="img/GALERIA/muffincentroyvariedad.jpg" alt="muffincentroyvariedad">
+                                </div>
+                                <a href="img/GALERIA/muffincentroyvariedad.jpg" data-fancybox="galeria" class="btn-brand">VER</a>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 mt-3" data-aos="fade-down">
+                            <div class="galeria-box">
+                                <div class="galeria-img">
+                                    <img src="img/GALERIA/rollosdecanela.jpg" alt="rollosdecanela">
+                                </div>
+                                <a href="img/GALERIA/rollosdecanela.jpg" data-fancybox="galeria" class="btn-brand">VER</a>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 mt-3" data-aos="fade-down">
+                            <div class="galeria-box">
+                                <div class="galeria-img">
+                                    <img src="img/GALERIA/anteojosconcafeyapple.jpg" alt="anteojosconcafeyapple">
+                                </div>
+                                <a href="img/GALERIA/anteojosconcafeyapple.jpg" data-fancybox="galeria" class="btn-brand">VER</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="row">
+                    <div class="col-lg-4 m-auto text-center">
+                        <div class="info-menú-box-text" data-aos="fade-down">
+                            <a href="galeria.html" class="btn">Ver Más</a>                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <!-- Sección De Productos -->
+    <section class="productos py-5" id="productos">
+        <div class="container">
+            <div class="row py-4">
+                <div class="position-relative d-flex align-items-center justify-content-center text-align-center my-4 mb-3">
+                    <h2 class="titulo-h2 display-1 text-uppercase py-4">MEJORES</h2>
+                    <h3 class="titulos-h3 position-absolute py-4">Productos</h3>
+                </div>
+            </div>
+
+            <div class="row gx-2 gy-4 pb-2 mb-3 pb-lg-3 mb-lg-3 justify-content-around align-items-center">
+                <div class="col-lg-4 pt-1 text-center">
+                    <div class="imagen" data-aos="fade-down">
+                        <img src="img/PRODUCTOS/cafeterahervidor.jpg" alt="cafeterahervidor">
+                    </div>
+                </div>
+
+                <div class="col-lg-6 pt-4">
+                    <div class="intro-info py-4">
+                        <h4 class="py-4">Ofrecemos los mejores productos Premium</h4>
+                        <p class="py-1">Café Premium</p>
+                    </div>
+
+
+                    <div class="row">
+                        <div class="col-mb-3 ps-lg-2 py-4">
+                            <div class="produc-info px-3 py-4 shadow-sm" data-aos="fade-down">
+                                <h5>$ 90,99</h5>
+                                <span>Precio especial</span>
+                                <p>Estamos encantados con nuestros café premium,
+                                por eso te llevamos la mejor cafetera más el hervidor de agua Bodum, para su mayor experiencia.</p>
+                            </div>
+
+                            <div class="icon-productos py-4" data-aos="fade-down">
+                                <a href="productos.html" class="btn">Ver Más</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+    <!-- Secciones de Cards que ofrecemos Productos -->
+            <div class="row">
+                <div class="col-12 section-intro my-5 py-2 text-center" data-aos="fade-down">
+                    <h3>Un Estilo de Vida</h3>
+                </div>
+            </div>
+
+            <div class="row g-4 py-5 text-center">
+                <div class="col-md-4" data-aos="fade-down" data-aos-delay="150">
+                    <div class="produc-member image-zoom">
+                        <a href="#" class="link-productos">
+                            <div class="image-zoom-wrapper">
+                                <img src="img/PRODUCTOS/cafegranos.jpg" alt="cafegranos">
+                            </div>
+                            <div class="productos-member-content">
+                                <h4>CURSOS</h4>
+                            </div>
+                        </a> 
+                    </div>
+                </div>
+
+
+                <div class="col-md-4" data-aos="fade-down" data-aos-delay="250">
+                    <div class="produc-member image-zoom">
+                        <a href="#" class="link-productos">
+                            <div class="image-zoom-wrapper">
+                                <img src="img/PRODUCTOS/kit-tazas-garra.jpg" alt="kit-tazas-garra">
+                            </div>
+                            <div class="productos-member-content">
+                                <h4>CAFÉ</h4>
+                            </div>
+                        </a> 
+                    </div>
+                </div>
+
+
+                <div class="col-md-4" data-aos="fade-down" data-aos-delay="350">
+                    <div class="produc-member image-zoom">
+                        <a href="#" class="link-productos">
+                            <div class="image-zoom-wrapper">
+                                <img src="img/PRODUCTOS/mesa-y-personas.jpg" alt="mesa-y-personas">
+                            </div>
+                            <div class="productos-member-content">
+                                <h4>COWORK</h4>
+                            </div>
+                        </a> 
+                    </div>
+                </div>
+
+
+
+                <div class="row">
+                    <div class="col-lg-4 m-auto text-center" data-aos="fade-down">
+                        <div class="info-menú-box-text">
+                            <a href="productos.html" class="btn">Ver Más</a>                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <!-- Sección De Contactanos -->
+    <section class="contactanos py-5" id="contactanos">
+        <div class="container">
+            <div class="row py-5">
+                <div class="position-relative d-flex align-items-center justify-content-center text-align-center mb-3">
+                    <h2 class="titulo-h2 display-1 text-uppercase py-4">PODES</h2>
+                    <h3 class="titulos-h3 position-absolute py-4">Contactarnos</h3>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-6 mt-5" data-aos="fade-down">
+                    <div class="contactanos p-4 d-flex border-custom">
+                        <div class="icon"><i class="fa-solid fa-phone"></i></div>
+                        <div class="ms-3">
+                            <h4>Teléfono</h4>
+                            <p class="mb-0">+54 9 11 9999 8888</p>
+                        </div>
+                    </div>
+
+                    <div class="contactanos p-4 d-flex border-custom" data-aos="fade-down">
+                        <div class="icon"><i class="fa-solid fa-envelope"></i></div>
+                        <div class="ms-3">
+                            <h4>Email</h4>
+                            <p class="mb-0">rootee@gmail.com</p>
+                        </div>
+                    </div>
+
+                    <div class="contactanos p-4 d-flex border-custom" data-aos="fade-down">
+                        <div class="icon"><i class="fa-solid fa-map-location"></i></div>
+                        <div class="ms-3">
+                            <h4>Dirección</h4>
+                            <p class="mb-0">Buenos Aires Argentina</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 mt-5 mt-lg-0" data-aos="fade-down">
+                    <form action="#" method="post" class="border-custom p-4">
+                        <div class="mb-3">
+                            <label for="nombre" class="mb-2">Nombre</label>
+                            <input type="text" class="form-control" id="nombre" name="nombre">
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="email" class="mb-2">Email</label>
+                            <input type="email" class="form-control" id="email" name="email">
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="texto" class="mb-2">Mensaje</label>
+                            <textarea class="form-control" id="texto" name="mensaje" rows="4" placeholder="Ingresar un comentario"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn ms-2 px-lg-5">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <!-- Sección Testimonios Clientes -->
+    <section class="testimonios py-5" id="testimonios">
+        <div class="container">
+            <div class="row py-5">
+                <div class="position-relative d-flex align-items-center justify-content-center text-align-center mb-3">
+                    <h2 class="titulo-h2 display-1 text-uppercase py-4">CLIENTES</h2>
+                    <h3 class="titulos-h3 position-absolute py-4">Testimonios</h3>
+                </div>
+            </div>
+
+            <!-- Slider -->
+            <div class="swiper mySwiper pb-5">
+                <div class="swiper-wrapper">
+
+                    <!-- Testimonios 1 -->
+                    <div class="swiper-slide cliente">
+                        <div class="testimonios p-4 border-custom">
+                            <i class="fas fa-quote-left"></i>
+                            <i class="fas fa-quote-right"></i>
+                            <img src="img/TESTIMONIOS/charlie.jpg" alt="charlie">
+                            <div class="estrellas mb-3">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="my-3">Excelente opciones de café con leche y pastelería y un servicio súper rápido y amigable.</p>
+                            <h4 class="h3">Charlie</h4>
+                            <span class="mb-0">Sabor sutil y suave.</span>
+                        </div>
+                    </div>
+
+
+                    <!-- Testimonios 2 -->
+                    <div class="swiper-slide cliente">
+                        <div class="testimonios p-4 border-custom">
+                            <i class="fas fa-quote-left"></i>
+                            <i class="fas fa-quote-right"></i>
+                            <img src="img/TESTIMONIOS/martin.jpg" alt="martin">
+                            <div class="estrellas mb-3">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="my-3">Maravillosa cafetería con excelentes bebidas espresso, Interior espacioso y bien diseñado.</p>
+                            <h4 class="h3">Martin</h4>
+                            <span class="mb-0">Sabor fuerte y afrutado.</span>
+                        </div>
+                    </div>
+
+
+                    <!-- Testimonios 3 -->
+                    <div class="swiper-slide cliente">
+                        <div class="testimonios p-4 border-custom">
+                            <i class="fas fa-quote-left"></i>
+                            <i class="fas fa-quote-right"></i>
+                            <img src="img/TESTIMONIOS/jesica.jpg" alt="jesica">
+                            <div class="estrellas mb-3">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="my-3">El café sin duda se convirtió en uno de mis favoritos, es un placer tomar una buen cafecito bien hecho.</p>
+                            <h4 class="h3">Jesica</h4>
+                            <span class="mb-0">Sabor fresco y minimalista.</span>
+                        </div>
+                    </div>
+
+
+                    <!-- Testimonios 4 -->
+                    <div class="swiper-slide cliente">
+                        <div class="testimonios p-4 border-custom">
+                            <i class="fas fa-quote-left"></i>
+                            <i class="fas fa-quote-right"></i>
+                            <img src="img/TESTIMONIOS/miguel.jpg" alt="miguel">
+                            <div class="estrellas mb-3">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="my-3">Después de dos meses como habitué de este lugar puedo decir, que este es el mejor café de especialidad.</p>
+                            <h4 class="h3">Miguel</h4>
+                            <span class="mb-0">A notas ácidas excelente.</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+            <div class="divider mt-4 pt-2 py-4"></div>
+        </div>
+    </section>
+    </main>
+
+
+
+
+    <!-- Pie de Página -->
+    <footer>
+        <div class = "container">
+            <div class = "row g-3">
+                <div class = "col-md-6 col-lg-3 py-4 icon-logo">
+                    <a href="#"><img src="img/LOGO/logocafe.png" alt="logocafe"></a>
+                    <p class="px-2 py-3">Café de la ciudad</p>
+                </div>
+
+                <div class = "col-md-6 col-lg-3 mx-auto py-3">
+                    <h5 class="mb-3 my-3">Información</h5>
+                    <div class = "d-flex justify-content-start align-items-start my-2">
+
+                        <ul class="list me-3"> 
+                            <li class="m-1"><a href="#"></a>Lourdes B Gaona Rotela</li>
+                            <li class="m-1"><a href="#"></a>DW.Profe: Bruno Cano</li>
+                            <li class="m-1"><a href="#"></a>beatrizrootee@gmail.com</li>
+                            <li class="m-1"><a href="#"></a>DGM4BV 2024</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class = "col-md-6 col-lg-3 py-3">
+                    <h5 class="mb-3 my-3">Síganos</h5>
+                    <div>
+                        <ul class="list-icon d-flex py-3">
+                            <li>
+                                <a href="https://www.instagram.com/" class="fs-4 me-4" target="_blank">
+                                    <i class="fa-brands fa-instagram"></i>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="https://www.twitter.com/" class="fs-4 me-4" target="_blank">
+                                    <i class="fa-brands fa-x-twitter"></i>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="https://www.facebook.com/" class="fs-4 me-4" target="_blank">
+                                    <i class="fa-brands fa-facebook-f"></i>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 py-4 p-2 footer-autor text-center">
+                <p class="mb-0">Diseñado por <span class="name">Lourdes B</span> Gaona Rotela.</p>                                
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Desplazarse al Botón Superior -->
+        <a href="#" class="scrollup" id="scroll-up"><i class="fa-solid fa-arrow-up"></i></a>
+
+
+    <!-- Fancybox AOS -->
+        <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@4.0/dist/fancybox.umd.js"></script>
+        <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+
+
+    <!-- MIXITUP FILTER JS -->
+        <script src="js/mixitup.min.js"></script>
+
+
+    <!-- Deslizador JS -->
+        <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+
+    <!-- External Scripts JS -->
+        <script src="js/main.js"></script>
+
+
+    <!-- External Scripts JS Bootstrap -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+
+
+</body>
+</html>

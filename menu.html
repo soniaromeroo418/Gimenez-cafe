@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lourdes Rotela, Estudiante de Diseño Gráfico">
+    <title>Café Gimenez</title>
+    <link rel="icon" type="imegen/png" href="img/LOGO/icon-logo.png">
+
+    <!-- Bootstrap links css -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+
+    <!-- Fancybox AOS -->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@4.0/dist/fancybox.css">
+        <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css">
+
+
+    <!-- Font/Swiper-bundle links -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+
+    <!-- Style links css -->
+        <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body>
+    <!-- Encabezado -->
+    <nav class="navbar py-3 navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><img src="img/LOGO/logocafe.png" alt="logocafe"></a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarColor02" aria-controls="navbarColor02" aria-expanded="false" aria-label="Navegación de palanca">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarColor02">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="nosotros.html">Nosotros</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="servicios.html">Servicios</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Menú</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="galeria.html">Galería</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="productos.html">Productos</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contactanos.html">Contactanos</a>
+                    </li>
+                </ul>
+
+    <!-- Nav Iconos -->
+                <div class="nav-btn d-flex ms-lg-3">
+                    <a href="#"><i class="fas fa-user"></i></a>
+                    <a href="#"><i class="fas fa-bag-shopping"></i></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- Sección Encabezado Banner -->
+    <header class="banner d-flex align-items-center justify-content-center text-center">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 py-2 mx-auto">
+                    <h1 class="display-2 fw-semibold align-items-center" data-aos="zoom-in">DISFRUTA UN CAFÉ <br> recién hecho</h1>
+                    <p class="mt-4 mb-2 py-2 p-5" data-aos="zoom-in">Bienvenido a un sabor incleíble en <br> cada momento y lugar</p>
+                </div>
+            </div>
+
+            <div class="inicio-scroll mx-2 mx-auto mt-6 py-4" data-aos="fade-down">
+                <a href="#menú"><img src="img/SCROLL/scrolldesplazado.png" alt="scrolldesplazado"></a>
+            </div>
+        </div>
+    </header>
+
+
+    <main>
+    <!-- Sección De Menú -->
+    <section class="menú py-3" id="menú">
+        <div class="container">
+            <div class="row  py-2">
+                <div class="position-relative d-flex align-items-center justify-content-center text-align-center my-5 mb-3">
+                    <h2 class="titulo-h2 display-1 position-absolute text-uppercase">CLASICOS</h2>
+                    <h3 class="titulos-h3 position-absolute">Menú</h3>
+                </div>
+            </div>
+
+
+            <div class="row d-flex flx-wrap my-4 py-5">
+                <ul class="nav justify-content-around" id="myTab" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="dulces-tab" data-bs-toggle="tab" data-bs-target="#dulces-tab-pane" type="button" role="tab" aria-controls="dulces-tab-pane" aria-selected="true">DULCES</button>
+                        <span class="stock ms-3">4 Productos</span>
+                    </li>
+
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="café-tab" data-bs-toggle="tab" data-bs-target="#café-tab-pane" type="button" role="tab" aria-controls="café-tab-pane" aria-selected="false">CAFÉ</button>
+                        <span class="stock ms-3">4 Productos</span>
+                    </li>
+
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tortas-tab" data-bs-toggle="tab" data-bs-target="#tortas-tab-pane" type="button" role="tab" aria-controls="tortas-tab-pane" aria-selected="false">TORTAS</button>
+                        <span class="stock ms-3">4 Productos</span>
+                    </li>
+                </ul>
+
+
+
+                <div class="tab-content py-4 my-4" id="myTabContent">
+                    <!-- DULCES -->
+                    <div class="tab-pane fade show active" id="dulces-tab-pane" role="tabpanel" aria-labelledby="dulces-tab" tabindex="0">
+                        <div class="row g-4 g-xxl-4">
+                            <div class="col-mb-3 col-sm-6 py-3" data-aos="fade-down">
+                                <div class="menú-item">
+                                    <div class="menú-shape py-1 text-center">
+                                        <img src="img/MENU/croissant.png" alt="croissant">
+                                    </div>
+                                    <div class="menú-datos py-1">
+                                        <h4>Croissant</h4>
+                                        <p>$ 3.800 <i class="fa-solid fa-credit-card"></i></p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-mb-3 col-sm-6 py-3" data-aos="fade-down">
+                                <div class="menú-item">
+                                    <div class="menú-shape py-1 text-center">
+                                        <img src="img/MENU/cookieschips.png" alt="cookieschips">
+                                    </div>
+                                    <div class="menú-datos py-1">
+                                        <h4>Cookies</h4>
+                                        <p>$ 1.200 <i class="fa-solid fa-credit-card"></i></p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-mb-3 col-sm-6 py-3" data-aos="fade-down">
+                                <div class="menú-item">
+                                    <div class="menú-shape py-1 text-center">
+                                        <img src="img/MENU/panecillosconpasas.png" alt="panecillosconpasas">
+                                    </div>
+                                    <div class="menú-datos py-1">
+                                        <h4>Panecillos</h4>
+                                        <p>$ 1.600 <i class="fa-solid fa-credit-card"></i></p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-mb-3 col-sm-6 py-3" data-aos="fade-down">
+                                <div class="menú-item">
+                                    <div class="menú-shape py-1 text-center">
+                                        <img src="img/MENU/medialuna.png" alt="medialuna">
+                                    </div>
+                                    <div class="menú-datos py-1">
+                                        <h4>Medialuna</h4>
+                                        <p>$ 1.400 <i class="fa-solid fa-credit-card"></i></p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                    <!-- CAFÉ -->
+                    <div class="tab-pane fade show" id="café-tab-pane" role="tabpanel" aria-labelledby="café-tab" tabindex="0">
+                        <div class="row g-4 g-xxl-4">
+                            <div class="col-mb-3 col-sm-6 py-3" data-aos="fade-down">
+                                <div class="menú-item">
+                                    <div class="menú-shape py-1 text-center">
+                                        <img src="img/MENU/m1mocchiato.png" alt="m1mocchiato">
+                                    </div>
+                                    <div class="menú-datos py-1">
+                                        <h4>MOCCHIATO</h4>
+                                        <p>$ 2.300 <i class="fa-solid fa-credit-card"></i></p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-mb-3 col-sm-6 py-3" data-aos="fade-down">
+                                <div class="menú-item">
+                                    <div class="menú-shape py-1 text-center">
+                                        <img src="img/MENU/m2latte.png" alt="m2latte">
+                                    </div>
+                                    <div class="menú-datos py-1">
+                                        <h4>LATTE</h4>
+                                        <p>$ 3.400 <i class="fa-solid fa-credit-card"></i></p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-mb-3 col-sm-6 py-3" data-aos="fade-down">
+                                <div class="menú-item">
+                                    <div class="menú-shape py-1 text-center">
+                                        <img src="img/MENU/m3flatwhite.png" alt="m3flatwhite">
+                                    </div>
+                                    <div class="menú-datos py-1">
+                                        <h4>FLAT WHITE</h4>
+                                        <p>$ 3.000 <i class="fa-solid fa-credit-card"></i></p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-mb-3 col-sm-6 py-3" data-aos="fade-down">
+                                <div class="menú-item">
+                                    <div class="menú-shape py-1 text-center">
+                                        <img src="img/MENU/m4americano.png" alt="m4americano">
+                                    </div>
+                                    <div class="menú-datos py-1">
+                                        <h4>AMERICANO</h4>
+                                        <p>$ 2.200 <i class="fa-solid fa-credit-card"></i></p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                    <!-- TORTAS -->
+                    <div class="tab-pane fade show" id="tortas-tab-pane" role="tabpanel" aria-labelledby="tortas-tab" tabindex="0">
+                        <div class="row g-4 g-xxl-4">
+                            <div class="col-mb-3 col-sm-6 py-3" data-aos="fade-down">
+                                <div class="menú-item">
+                                    <div class="menú-shape py-1 text-center">
+                                        <img src="img/MENU/cakealmendra.png" alt="cakealmendra">
+                                    </div>
+                                    <div class="menú-datos py-1">
+                                        <h4>Cake almendra</h4>
+                                        <p>$ 2.000 <i class="fa-solid fa-credit-card"></i></p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-mb-3 col-sm-6 py-3" data-aos="fade-down">
+                                <div class="menú-item">
+                                    <div class="menú-shape py-1 text-center">
+                                        <img src="img/MENU/cupcake.png" alt="cupcake">
+                                    </div>
+                                    <div class="menú-datos py-1">
+                                        <h4>Cupcake</h4>
+                                        <p>$ 1.600 <i class="fa-solid fa-credit-card"></i></p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-mb-3 col-sm-6 py-3" data-aos="fade-down">
+                                <div class="menú-item">
+                                    <div class="menú-shape py-1 text-center">
+                                        <img src="img/MENU/donuts.png" alt="donuts">
+                                    </div>
+                                    <div class="menú-datos py-1">
+                                        <h4> Donuts</h4>
+                                        <p>$ 2.800 <i class="fa-solid fa-credit-card"></i></p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-mb-3 col-sm-6 py-2" data-aos="fade-down">
+                                <div class="menú-item">
+                                    <div class="menú-shape py-1 text-center">
+                                        <img src="img/MENU/redpie.png" alt="redpie">
+                                    </div>
+                                    <div class="menú-datos py-1">
+                                        <h4> Red Velvet</h4>
+                                        <p>$ 3.600 <i class="fa-solid fa-credit-card"></i></p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section class="section-padding section-connector">
+        <div class="container">
+            <div class="row d-flex flx-wrap py-4">
+                <ul class="nav nav-pills mb-3 justify-content-around" id="pills-tab" role="tablist">
+                    <li class="nav-item py-3" role="presentation">
+                        <button class="nav-link active" id="pills-dulces-tab" data-bs-toggle="pill" data-bs-target="#pills-dulces" type="button" role="tab" aria-controls="pills-dulces" aria-selected="true">DULCES</button>
+                    </li>
+
+                    <li class="nav-item py-3" role="presentation">
+                        <button class="nav-link" id="pills-café-tab" data-bs-toggle="pill" data-bs-target="#pills-café" type="button" role="tab" aria-controls="pills-café" aria-selected="false">CAFÉ</button>
+                    </li>
+
+                    <li class="nav-item py-3" role="presentation">
+                        <button class="nav-link" id="pills-tortas-tab" data-bs-toggle="pill" data-bs-target="#pills-tortas" type="button" role="tab" aria-controls="pills-tortas" aria-selected="false">TORTAS</button>
+                    </li>
+                </ul>
+
+
+
+                <div class="tab-content py-4" id="pills-tabContent">
+                    <!-- DULCES -->
+                    <div class="tab-pane fade show active" id="pills-dulces" role="tabpanel" aria-labelledby="dulces-tab" tabindex="0">
+                        <div class="row gy-5 g-4 g-xxl-4">
+                            <div class="col-md-6 col-mb-3 col-sm-6 py-3" data-aos="fade-down">
+                                <div class="menú-item">
+                                    <div class="menú-text p-5 py-4">
+                                        <h4>Croissant</h4>
+                                        <p class="mb-0 py-2">Con nutella o almendras</p>
+                                        <small class="text-brand">$ 3.800</small>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-md-6 col-mb-3 col-sm-6 py-3" data-aos="fade-down">
+                                <div class="menú-item">
+                                    <div class="menú-text p-5 py-4">
+                                        <h4>Cookies</h4>
+                                        <p class="mb-0 py-2">Con chips de chocolates</p>
+                                        <small class="text-brand">$ 1.200</small>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-mb-3 col-sm-6 py-3" data-aos="fade-down">
+                                <div class="menú-item">
+                                    <div class="menú-text p-5 py-4">
+                                        <h4>Panecillos</h4>
+                                        <p class="mb-0 py-2">Libre de gluten y con pasas</p>
+                                        <small class="text-brand"> $ 1.600 </small>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-mb-3 col-sm-6 py-3" data-aos="fade-down">
+                                <div class="menú-item">
+                                    <div class="menú-text p-5 py-4">
+                                        <h4>Medialuna</h4>
+                                        <p class="mb-0 py-2">Sin tacc o de manteca</p>
+                                        <small class="text-brand"> $ 1.400</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                    <!-- CAFÉ -->
+                    <div class="tab-pane fade show" id="pills-café" role="tabpanel" aria-labelledby="café-tab" tabindex="0">
+                        <div class="row g-4 g-xxl-4">
+                            <div class="col-mb-3 col-sm-6 py-3" data-aos="fade-down">
+                                <div class="menú-item">
+                                    <div class="menú-text p-5 py-4">
+                                        <h4>MOCCHIATO</h4>
+                                        <p class="mb-0 py-2">Doble espresso + 120ml leche con variedades</p>
+                                        <small class="text-brand"> $ 2.300</small>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-mb-3 col-sm-6 py-3" data-aos="fade-down">
+                                <div class="menú-item">
+                                    <div class="menú-text p-5 py-4">
+                                        <h4>LATTE</h4>
+                                        <p class="mb-0 py-2">Espresso + 180ml leche con variedades</p>
+                                        <small class="text-brand"> $ 3.400</small>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-mb-3 col-sm-6 py-3" data-aos="fade-down">
+                                <div class="menú-item">
+                                    <div class="menú-text p-5 py-4">
+                                        <h4>FLAT WHITE</h4>
+                                        <p class="mb-0 py-2">Espresso doble + 180ml leche con variedades</p>
+                                        <small class="text-brand"> $ 3.000</small>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-mb-3 col-sm-6 py-3" data-aos="fade-down">
+                                <div class="menú-item">
+                                    <div class="menú-text p-5 py-4">
+                                        <h4>AMERICANO</h4>
+                                        <p class="mb-0 py-2">Espresso + 12ML/180ml de agua </p>
+                                        <small class="text-brand"> $ 2.200</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                    <!-- TORTAS -->
+                    <div class="tab-pane fade show" id="pills-tortas" role="tabpanel" aria-labelledby="tortas-tab" tabindex="0">
+                        <div class="row g-4 g-xxl-4">
+                            <div class="col-mb-3 col-sm-6 py-3" data-aos="fade-down">
+                                <div class="menú-item">
+                                    <div class="menú-text p-5 py-4">
+                                        <h4>Cake almendra</h4>
+                                        <p class="mb-0 py-2">Con amaretto y almendras</p>
+                                        <small class="text-brand"> $ 2.000</small>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-mb-3 col-sm-6 py-3" data-aos="fade-down">
+                                <div class="menú-item">
+                                    <div class="menú-text p-5 py-4">
+                                        <h4>Cupcake</h4>
+                                        <p class="mb-0 py-2">Chocolate y chips amargo con crema y cacao</p>
+                                        <small class="text-brand"> $ 1.600</small>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-mb-3 col-sm-6 py-3" data-aos="fade-down">
+                                <div class="menú-item">
+                                    <div class="menú-text p-5 py-4">
+                                        <h4>Donuts</h4>
+                                        <p class="mb-0 py-2">Rellena de chocolate con cobertura de maní</p>
+                                        <small class="text-brand"> $ 2.800</small>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-mb-3 col-sm-6 py-3" data-aos="fade-down">
+                                <div class="menú-item">
+                                    <div class="menú-text p-5 py-4">
+                                        <h4>Red Velvet</h4>
+                                        <p class="mb-0 py-2">Bizcochuelo rojo de vainilla con crema</p>
+                                        <small class="text-brand"> $ 3.600</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="row py-5 mt-4">
+                    <div class="app-descargar col-lg-6 m-auto p-4 my-4 text-center">
+                        <div class="info-menú-box-text py-2">
+                            <p>Los grandes días comienzan <br> con un gran café</p>
+                            <a href="#" class="btn">Descargar APP</a>                            
+                            <a href="#" class="btn">Ordenar AHORA</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="divider mt-4 pt-2 py-4"></div>
+        </div>
+    </section>
+    </main>
+
+
+
+
+    <!-- Pie de Página -->
+    <footer>
+        <div class = "container">
+            <div class = "row g-3">
+                <div class = "col-md-6 col-lg-3 py-4 icon-logo">
+                    <a href="#"><img src="img/LOGO/logocafe.png" alt="logocafe"></a>
+                    <p class="px-2 py-3">Café de la ciudad</p>
+                </div>
+
+                <div class = "col-md-6 col-lg-3 mx-auto py-3">
+                    <h5 class="mb-3 my-3">Información</h5>
+                    <div class = "d-flex justify-content-start align-items-start my-2">
+
+                        <ul class="list me-3"> 
+                            <li class="m-1"><a href="#"></a>Lourdes B Gaona Rotela</li>
+                            <li class="m-1"><a href="#"></a>DW.Profe: Bruno Cano</li>
+                            <li class="m-1"><a href="#"></a>beatrizrootee@gmail.com</li>
+                            <li class="m-1"><a href="#"></a>DGM4BV 2024</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class = "col-md-6 col-lg-3 py-3">
+                    <h5 class="mb-3 my-3">Síganos</h5>
+                    <div>
+                        <ul class="list-icon d-flex py-3">
+                            <li>
+                                <a href="https://www.instagram.com/" class="fs-4 me-4" target="_blank">
+                                    <i class="fa-brands fa-instagram"></i>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="https://www.twitter.com/" class="fs-4 me-4" target="_blank">
+                                    <i class="fa-brands fa-x-twitter"></i>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="https://www.facebook.com/" class="fs-4 me-4" target="_blank">
+                                    <i class="fa-brands fa-facebook-f"></i>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 py-4 p-2 footer-autor text-center">
+                <p class="mb-0">Diseñado por <span class="name">Lourdes B</span> Gaona Rotela.</p>                                
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Desplazarse al Botón Superior -->
+        <a href="#" class="scrollup" id="scroll-up"><i class="fa-solid fa-arrow-up"></i></a>
+
+
+    <!-- Fancybox AOS -->
+        <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@4.0/dist/fancybox.umd.js"></script>
+        <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+
+
+    <!-- MIXITUP FILTER JS -->
+        <script src="js/mixitup.min.js"></script>
+
+
+    <!-- Deslizador JS -->
+        <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+
+    <!-- External Scripts JS -->
+        <script src="js/main.js"></script>
+
+
+    <!-- External Scripts JS Bootstrap -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+
+
+</body>
+</html>

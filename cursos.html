@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lourdes Rotela, Estudiante de Diseño Gráfico">
+    <title>Café Gimenez</title>
+    <link rel="icon" type="imegen/png" href="img/LOGO/icon-logo.png">
+
+    <!-- Bootstrap links css -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+
+    <!-- Fancybox AOS -->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@4.0/dist/fancybox.css">
+        <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css">
+
+
+    <!-- Font/Swiper-bundle links -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+
+    <!-- Style links css -->
+        <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body>
+    <!-- Encabezado -->
+    <nav class="navbar py-3 navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><img src="img/LOGO/logocafe.png" alt="logocafe"></a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarColor02" aria-controls="navbarColor02" aria-expanded="false" aria-label="Navegación de palanca">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarColor02">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="nosotros.html">Nosotros</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="servicios.html">Servicios</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="menu.html">Menú</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="galeria.html">Galería</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Productos</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contactanos.html">Contactanos</a>
+                    </li>
+                </ul>
+
+    <!-- Nav Iconos -->
+                <div class="nav-btn d-flex ms-lg-3">
+                    <a href="#"><i class="fas fa-user"></i></a>
+                    <a href="#"><i class="fas fa-bag-shopping"></i></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- Sección Encabezado Banner -->
+    <header class="banner d-flex align-items-center justify-content-center text-center">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 py-2 mx-auto">
+                    <h1 class="display-2 fw-semibold align-items-center" data-aos="zoom-in">DISFRUTA UN CAFÉ <br> recién hecho</h1>
+                    <p class="mt-4 mb-2 py-2 p-5" data-aos="zoom-in">Bienvenido a un sabor incleíble en <br> cada momento y lugar</p>
+                </div>
+            </div>
+
+            <div class="inicio-scroll mx-2 mx-auto mt-6 py-4" data-aos="fade-down">
+                <a href="#productos"><img src="img/SCROLL/scrolldesplazado.png" alt="scrolldesplazado"></a>
+            </div>
+        </div>
+    </header>
+
+
+
+
+    <main>
+    <!-- Sección De Productos En Cafe / CURSOS -->
+    <section class="productos py-3" id="productos">
+        <div class="container-fluid">
+            <div class="row py-2">
+                <div class="position-relative d-flex align-items-center justify-content-center text-align-center my-5 mb-3">
+                    <h2 class="titulo-h2 display-1 position-absolute text-uppercase">MEJORES</h2>
+                    <h3 class="titulos-h3 position-absolute">Cursos</h3>
+                </div>
+            </div>
+
+
+            <div class="position-relative-md visible-when-content-ready">
+                <div class="row align-items-center">
+                    <div class="col">
+                        <div class="row align-items-center py-5">
+                            <div class="col-auto">
+                                <div class="cursos-inicio mb-0 mb-md-2">
+                                    <a class="cursos-inicio" href="productos.html" title="productos">Inicio</a>
+                                    <span class="separator">.</span>
+                                    <span class="active">Cursos</span>
+                                </div>                    
+                                
+                                <div class="cursos-subtitle py-4" data-store="cursos-subtitle">
+                                    <h3>Cursos</h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="row">
+                <div class="filters-sidebar col-md-2 d-none d-md-block visible-when-content-ready">
+                    <div class="visible-when-content-ready">
+                        <div class="d-none d-md-block">
+                            <ul class="cursos-list js-accordion-container">
+                                <li class="mb-4">
+                                    <a class="#">Barismo Inicial</a>
+                                </li>
+
+                                <li class="mb-4">
+                                    <a class="#">Variables del Filtrado</a>
+                                </li>
+
+                                <li class="mb-4">
+                                    <a class="#">Mixología y café</a>
+                                </li>
+
+                            </ul>
+                            <div class="divider mt-4 pt-2"></div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <div class="col pl-0">
+                    <div class="row">
+                        <div class="col-md-4 col-lg-5">
+                            <div class="derecha-img is-inViewport" data-aos="fade-down">
+                                <img src="img/PRODUCTOS/barismo-inicial.jpg" alt="barismo-inicial">
+                            </div>
+                        </div>
+
+
+                        <div class="col-md-6 col-lg-7">
+                            <div class="derecha-texto-cursos px-4 my-4 py-2" data-aos="fade-down">
+                                <h4 class="py-2 fs-4">¡Hola, futuros baristas!</h4>
+                                <p class=" mb-4 m-auto me-lg-6">En este <strong>curso</strong> vas a aprender no solo sobre el café desde los teórico,
+                                    sino que poder vivir las reales experiencias de trabajar detrás de las barra. <br> El enfoque en las prácticas
+                                    profesionales: en estos métodos y como en las preparaciónes, el lenguaje de los baristas, orden, limpieza y los
+                                    manejos de los espacios. <br> En cada jornadas incluyendo en las prácticas para soltarte, conocer las herramientas
+                                    y desarrollar todas las habilidades reales, también vas a poder contar con los materiales teóricos y lecturas que
+                                    van a acompañan a la formación no solo con los fundamentos sólidos.</p>
+                            </div>
+
+                            <div class="py-2 mt-2" data-aos="fade-down">
+                                <a href="contactanos.html" class="btn">Consultar Precio</a>
+                            </div>
+                        </div>
+
+
+
+                        <div class="divider mt-4 pt-4 py-4"></div>
+                        <div class="row flex-row-reverse">
+                            <div class="col-md-6 col-lg-5 my-2 py-2">
+                                <div class="izquierda-img is-inViewport" data-aos="fade-down">
+                                    <img src="img/PRODUCTOS/variables-del-filtrado.jpg" alt="variables-del-filtrado">
+                                </div>
+                            </div>
+
+
+                            <div class="col-md-6 col-lg-7 py-2">
+                                <div class="izquierda-texto-cursos px-4 my-4 py-1" data-aos="fade-down">
+                                    <h4 class="py-2 fs-4">Variables del Filtrado</h4>
+                                    <p class="mb-4 m-auto me-lg-6">Este <strong>workshop</strong> vamos a introducirnos no solo en los principales
+                                        variables de los filtrados, con el objetivo de comprender cómo influyen en los resultado final en las tazas.
+                                        También a partir de ese entendimientos, llevaremos ese conocimiento al plano sensorial, explorar aromas,
+                                        sabores y texturas. <br> Nos estaremos enfocando en el armado de las recetas como herramienta clave para
+                                        ajustar cada preparación y así lograr cafés filtrados más equilibrados y expresivos.</p>
+                                </div>
+
+                                <div class="py-2 mt-2" data-aos="fade-down">
+                                    <a href="contactanos.html" class="btn">Consultar Precio</a>
+                                </div>
+                            </div>
+                        </div>
+
+
+
+                        <div class="divider mt-4 pt-4 py-4"></div>
+                        <div class="col-md-6 col-lg-5 my-2 py-2">
+                            <div class="derecha-img is-inViewport" data-aos="fade-down">
+                                <img src="img/PRODUCTOS/mixologia_y_cafe.jpg" alt="mixologia_y_cafe">
+                            </div>
+                        </div>
+
+
+                        <div class="col-md-6 col-lg-7 py-2">
+                            <div class="derecha-texto-cursos px-4 my-4 py-1" data-aos="fade-down">
+                                <h4 class="py-2 fs-4">Mixología y café</h4>
+                                <p class="mb-4 m-auto me-lg-6">El <strong>workshop</strong> de Mixología y Café vamos a explorar y profundizar en
+                                    las técnicas de mixología aplicadas al universo del café. Trabajaremos con especias, ácidos, frutas, verduras
+                                    y distintos tipos de café, aprendiendo a combinarlos, a potenciarlos y a equilibrarlos para crear bebidas
+                                    únicas y memorables. <br> El objetivo es complejizar no solo los sabores, si no que construir los mejores
+                                    perfiles y lograr el balance ideal. También construir una de las experiencias creativas que une los mejores
+                                    del barismo con la belleza de la coctelería.</p>
+                            </div>
+
+                            <div class="py-2 mt-2" data-aos="fade-down">
+                                <a href="contactanos.html" class="btn">Consultar Precio</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="divider mt-4 pt-2 py-4"></div>
+        </div>
+    </section>
+    </main>
+
+
+
+
+    <!-- Pie de Página -->
+    <footer>
+        <div class = "container">
+            <div class = "row g-3">
+                <div class = "col-md-6 col-lg-3 py-4 icon-logo">
+                    <a href="#"><img src="img/LOGO/logocafe.png" alt="logocafe"></a>
+                    <p class="px-2 py-3">Café de la ciudad</p>
+                </div>
+
+                <div class = "col-md-6 col-lg-3 mx-auto py-3">
+                    <h5 class="mb-3 my-3">Información</h5>
+                    <div class = "d-flex justify-content-start align-items-start my-2">
+
+                        <ul class="list me-3"> 
+                            <li class="m-1"><a href="#"></a>Lourdes B Gaona Rotela</li>
+                            <li class="m-1"><a href="#"></a>DW.Profe: Bruno Cano</li>
+                            <li class="m-1"><a href="#"></a>beatrizrootee@gmail.com</li>
+                            <li class="m-1"><a href="#"></a>DGM4BV 2024</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class = "col-md-6 col-lg-3 py-3">
+                    <h5 class="mb-3 my-3">Síganos</h5>
+                    <div>
+                        <ul class="list-icon d-flex py-3">
+                            <li>
+                                <a href="https://www.instagram.com/" class="fs-4 me-4" target="_blank">
+                                    <i class="fa-brands fa-instagram"></i>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="https://www.twitter.com/" class="fs-4 me-4" target="_blank">
+                                    <i class="fa-brands fa-x-twitter"></i>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="https://www.facebook.com/" class="fs-4 me-4" target="_blank">
+                                    <i class="fa-brands fa-facebook-f"></i>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 py-4 p-2 footer-autor text-center">
+                <p class="mb-0">Diseñado por <span class="name">Lourdes B</span> Gaona Rotela.</p>                                
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Desplazarse al Botón Superior -->
+        <a href="#" class="scrollup" id="scroll-up"><i class="fa-solid fa-arrow-up"></i></a>
+
+
+    <!-- Fancybox AOS -->
+        <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@4.0/dist/fancybox.umd.js"></script>
+        <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+
+
+    <!-- MIXITUP FILTER JS -->
+        <script src="js/mixitup.min.js"></script>
+
+
+    <!-- Deslizador JS -->
+        <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+
+    <!-- External Scripts JS -->
+        <script src="js/main.js"></script>
+
+
+    <!-- External Scripts JS Bootstrap -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+
+
+</body>
+</html>
